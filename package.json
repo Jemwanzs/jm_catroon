@@ -9,7 +9,8 @@
     "lint": "eslint",
     "remotion": "remotion studio src/remotion/index.ts",
     "render": "remotion render src/remotion/index.ts Episode1 out/episode-1.mp4",
-    "voices": "tsx --env-file=.env.local scripts/generate-voice-lines.ts"
+    "voices": "tsx --env-file=.env.local scripts/generate-voice-lines.ts",
+    "voices:local": "tsx scripts/generate-local-voice.ts"
   },
   "dependencies": {
     "@elevenlabs/elevenlabs-js": "^2.56.0",
