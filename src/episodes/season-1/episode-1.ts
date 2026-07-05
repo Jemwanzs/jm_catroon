@@ -1,8 +1,5 @@
 import type { EpisodeDefinition } from "../types";
 
-const SKY = "#87ceeb";
-const HOME_ROOM = "#f2e4c9";
-
 export const episode1: EpisodeDefinition = {
   id: "s1e1",
   season: 1,
@@ -18,7 +15,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 5,
           speaker: "bright",
           cast: ["bright", "libbie"],
-          background: HOME_ROOM,
+          environment: "home-room",
           line: "Captain Libbie, your airplane cannot beat my gaming spaceship!",
         },
         {
@@ -26,7 +23,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 5,
           speaker: "libbie",
           cast: ["bright", "libbie"],
-          background: HOME_ROOM,
+          environment: "home-room",
           line: "A real pilot can fly higher than your game levels!",
         },
       ],
@@ -40,7 +37,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 8,
           speaker: "james",
           cast: ["james", "bright", "libbie"],
-          background: HOME_ROOM,
+          environment: "home-room",
           line: "Welcome to the Great Dream Challenge! Bright explains how gaming changes the world, Libbie explains how pilots connect people. Winner takes the Future Star Trophy.",
         },
         {
@@ -48,7 +45,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 8,
           speaker: "bright",
           cast: ["bright"],
-          background: SKY,
+          environment: "outdoor-day",
           line: "Games aren't just playing — they teach strategy, creativity, technology, and problem solving!",
         },
         {
@@ -56,7 +53,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 5,
           speaker: "shanniz",
           cast: ["bright", "shanniz"],
-          background: SKY,
+          environment: "outdoor-day",
           line: "Wait, I joined your game by accident... and I'm winning?!",
         },
         {
@@ -64,7 +61,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 8,
           speaker: "libbie",
           cast: ["libbie"],
-          background: SKY,
+          environment: "outdoor-day",
           line: "Pilots connect countries and help people travel. It takes discipline and confidence!",
         },
         {
@@ -72,7 +69,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 5,
           speaker: "shanniz",
           cast: ["libbie", "shanniz"],
-          background: SKY,
+          environment: "outdoor-day",
           line: "I packed snacks for the flight! My teddy bear even has its own passport.",
         },
       ],
@@ -86,7 +83,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 6,
           speaker: "james",
           cast: ["james", "bright", "libbie", "shanniz"],
-          background: HOME_ROOM,
+          environment: "home-room",
           line: "The biggest dream isn't about beating someone else — it's about becoming the best version of yourself.",
         },
         {
@@ -94,7 +91,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 5,
           speaker: "bright",
           cast: ["bright", "libbie"],
-          background: HOME_ROOM,
+          environment: "home-room",
           line: "Let's combine dreams — a flying adventure game!",
         },
       ],
@@ -108,7 +105,7 @@ export const episode1: EpisodeDefinition = {
           durationInSeconds: 5,
           speaker: "bright",
           cast: ["bright", "libbie"],
-          background: "#0a0a2a",
+          environment: "outdoor-night",
           line: "Your next mission is waiting... TO BE CONTINUED...",
         },
       ],

@@ -63,7 +63,7 @@ export function Episode1Composition() {
           <Sequence key={beat.id} from={from} durationInFrames={durationInFrames} name={beat.id}>
             <AbsoluteFill>
               {audioSrc && <Audio src={audioSrc} />}
-              <RemotionScene background={beat.background}>
+              <RemotionScene environment={beat.environment}>
                 {beat.cast.map((id, i) => (
                   <AnimatedCharacter
                     key={id}

@@ -1,3 +1,5 @@
+import type { EnvironmentTheme } from "@/components/scenes/environments/types";
+
 export type CharacterId = "james" | "bright" | "libbie" | "shanniz";
 
 export interface EpisodeBeat {
@@ -8,7 +10,7 @@ export interface EpisodeBeat {
   line: string;
   /** Characters visible on stage during this beat, left to right. */
   cast: CharacterId[];
-  background?: string;
+  environment: EnvironmentTheme;
 }
 
 export interface EpisodeSegment {
